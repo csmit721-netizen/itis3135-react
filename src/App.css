@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #F2D3CB;
+  color: #4D382F;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* The site class keeps the website centered and limits its width. */
+.site {
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding-top: 15px;
+}
+
+header h1 {
+  color: #4D382F;
+  font-family: Georgia, serif;
+  font-size: 40px;
+}
+
+.tagline {
+  margin-top: -15px;
+}
+
+hr {
+  border: 3px solid #967A6C;
+}
+
+nav {
+  text-align: center;
+  margin: 15px 0;
+}
+
+nav a {
+  color: #967A6C;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 8px;
+}
+
+nav a:hover {
+  color: #4D382F;
+  text-decoration: underline;
+}
+
+/* Main content */
+main {
+  margin: 25px 0;
+  padding: 10px;
+}
+
+h2,
+h3 {
+  color: #4D382F;
+  font-family: Georgia, serif;
+}
+
+h2 {
+  text-align: center;
+}
+
+.centered {
+  text-align: center;
+}
+
+/* Images */
+.snake-logo {
+  display: block;
+  width: 250px;
+  max-width: 100%;
+  margin: 20px auto;
+}
+
+.preview-image {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  color: #967A6C;
+}
+
+/* The photo gallery class arranges the images in a flexible layout. */
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.photo-gallery figure {
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+
+.photo-gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Quote */
+blockquote {
+  border-left: 4px solid #967A6C;
+  padding: 10px 20px;
+  margin: 25px auto;
+  max-width: 600px;
+}
+
+/* Links */
+a {
+  color: #967A6C;
+}
+
+a:hover {
+  color: #4D382F;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 35px;
+  padding-bottom: 20px;
+}
+
+footer a {
+  color: #967A6C;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive layout for smaller screens. */
+@media (max-width: 600px) {
+  .site {
+    width: 100%;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .photo-gallery figure {
+    flex-basis: 100%;
+  }
+}
